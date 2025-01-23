@@ -28,3 +28,6 @@ The test was run with the following dungeon sizes and random seeds:
 
 # Result
 ![stepsperdungeonsize.jpg](https://github.com/DenSheneer/AT_PathfindingPerformance/blob/main/WikiMedia/stepsperdungeonsize.jpg)
+
+# Observations
+It is expected that the avarage solution's number would increase as the dungeon gets larger. However, based on the results, DFS clearly seems to perform increasingly worse compared to A*. This is presumably due to the nature of DEPTH first. When a dungeon's depth increases, the likelihood of DFS returning a solution with a large number of unnessecary steps also increases. A* does not suffer from this; it always find the shortest path.
