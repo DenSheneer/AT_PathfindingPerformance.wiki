@@ -2,7 +2,7 @@
 This test aims to discover the differences in execution time scaling over increasing dungeon sizes between Depth-First-Search (DFS) and A* algorithms. The implementation of the DFS algortihm is inspired from a YouTube video tutorial by [YouTube video tutorial by SilverlyBee](https://youtu.be/gHU5RQWbmWE), with some modifications to make the method recursive instead of using a while-loop. The A* algorithm was obtained from another [YouTube video tutorial by Sebastian Lague](https://youtu.be/-L-WgKMFuhE), slightly modified to work within the already-established dungeon generation context.
 
 # Methodology
-The application was used to run 110 tests with both algorithms. Between runs, the level was reloaded to use the same sequence produced by the same random seed. The random seed differed from dungeon size to dungeon size but never from run to run. The first 10 runs were excluded from the results so the program's warm-up period is not included (these execution times were always longer).
+The application was used to run 110 tests with both algorithms. Between runs, the level was reloaded to use the same sequence produced by the same random seed. The random seed differed from dungeon size to dungeon size but never from run to run. The first 10 runs were excluded from the results so the program's warm-up period is not included (these execution times were always longer). The average execution time was taken per 100 tests per dungeon, per algorithm.
 
 This was repeated for map sizes:
 * 10x10 (78 rooms, seed 9999)
