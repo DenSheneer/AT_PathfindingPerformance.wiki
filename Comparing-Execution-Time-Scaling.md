@@ -15,3 +15,11 @@ This was repeated for map sizes:
 * 80x80 (4752 rooms, seed 10)
 * 90x90 (3051 rooms, seed 10)
 * 100x100 (5172 rooms, seed 50)
+
+# Result
+![executiontimeperdungeondepth.jpg](https://github.com/DenSheneer/AT_PathfindingPerformance/blob/main/WikiMedia/executiontimeperdungeondepth.jpg)
+
+# Observations
+For smaller dungeons (size 10x10 to 30x30), the algorithms have very similar execution times. Even though both algorithms seem to scale linearly with the increasing dungeon dimensions, DFS seems to do so at a higher rate. In big O terms: both algorithms are presumably O(N) but `(DFS N > A* N)`.
+
+Based on these results we can observe that A* is faster on avarage.
