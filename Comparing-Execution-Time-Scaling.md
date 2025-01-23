@@ -4,6 +4,8 @@ This test aims to discover the differences in execution time scaling over increa
 # Methodology
 The application was used to run 110 tests with both algorithms. Between runs, the level was reloaded to use the same sequence produced by the same random seed. The random seed differed from dungeon size to dungeon size but never from run to run. The first 10 runs were excluded from the results so the program's warm-up period is not included (these execution times were always longer). The average execution time was taken per 100 tests per dungeon, per algorithm.
 
+The execution time was 
+
 This was repeated for map sizes:
 * 10x10 (78 rooms, seed 9999)
 * 20x20 (248 rooms, seed 9999)
