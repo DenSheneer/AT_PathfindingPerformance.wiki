@@ -21,3 +21,20 @@ Once a dungeon has been generated, a pathfinding implementation can be selected 
 * $\color{#00FFD7}{cyan}$ - DFS async
 * $\color{#FFFF00}{yellow}$ - DFS multi-threaded
 * $\color{#FF00B4}{purple}$ -A*
+
+# JSON generation
+Every pathfind result is exported to a .JSON file. This file can be found at `{Application.persistentDataPath}/PathfindingResult.json`. This .json file is compatible with Microsoft Excel. A typical result looks like this:
+
+```javascript
+[
+  {
+    "DungeonSizeX": 30,
+    "DungeonSizeY": 30,
+    "NrOfRooms": 427,
+    "PathfindMode": "Astar",
+    "TimeMilliseconds": 6.2561,
+    "Steps": 18,
+    "RandomSeed": 689609460
+  }
+]
+```
