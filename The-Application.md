@@ -15,7 +15,7 @@ Resetting the dungeon is done by resetting the scene. This should be kept in min
 ![dungeonsizeandbuttons.jpg](https://github.com/DenSheneer/AT_PathfindingPerformance/blob/main/WikiMedia/dungeonsizeandbuttons.jpg)
 
 # Pathfinder controls
-Once a dungeon has been generated, a pathfinding implementation can be selected with any of the buttons. Activating a button will select a random room to pathfind to. The agent will try to find a path using the selected algorithm. Once a path is found, it will be highlighted using the color that corresponds to the used pathfinding algorithm. The run-frequency can be tuned.
+Once a dungeon has been generated, a pathfinding implementation can be selected with any of the top-left buttons. Activating a button will select a random room to pathfind to. The agent will try to find a path using the selected algorithm. Once a path is found, it will be highlighted using the color that corresponds to the pathfinding algorithm that was used. The run-frequency can be tuned.
 
 * $\color{#FF9500}{orange}$ - DFS
 * $\color{#00FFD7}{cyan}$ - DFS async
