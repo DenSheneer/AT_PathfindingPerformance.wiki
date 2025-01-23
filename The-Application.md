@@ -1,4 +1,4 @@
-# Dungeon Generation
+# Dungeon Generation Controls
 The application (app) that can be used to gather pathfinding performance results is a Unity executable. The app features simple buttons and input fields that enable the creation of a dungeon.
 
 The input fields relevant for dungeon creation are:
@@ -13,3 +13,11 @@ The dungeon generation process might take a while to complete, while displaying 
 Resetting the dungeon is done by resetting the scene. This should be kept in mind as any custom parameters will be reset to their defaults.
 
 ![dungeonsizeandbuttons.jpg](https://github.com/DenSheneer/AT_PathfindingPerformance/blob/main/WikiMedia/dungeonsizeandbuttons.jpg)
+
+# Pathfinder controls
+Once a dungeon has been generated, a pathfinding implementation can be selected with any of the buttons. Activating a button will select a random room to pathfind to. The agent will try to find a path using the selected algorithm. Once a path is found, it will be highlighted using the color that corresponds to the used pathfinding algorithm. The run-frequency can be tuned.
+
+* $\color{#FF9500}{orange}$ - DFS
+* $\color{#00FFD7}{cyan}$ - DFS async
+* $\color{#FFFF00}{yellow}$ - DFS multi-threaded
+* $\color{#FF00B4}{purple}$ -A*
